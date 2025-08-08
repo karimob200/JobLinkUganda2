@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Listings - Joblink Uganda</title>
+    <link rel="stylesheet" href="jobs.css">
+</head>
+<body>
+
+    <header>
+        <img src="MyLogo.png" alt="MyLogo">
+        <p>Connecting Job Seekers with Employers</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#">Jobs</a>
+        <a href="employers.html">Employers</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" id="jobSearch" placeholder="Search for jobs...">
+    </div>
+
+    <!-- Job Listings -->
+    <div class="jobs-container" id="jobList">
+        <div class="job-card">
+            <h3>Graphic Designer</h3>
+            <p>Company: Creative Minds Ltd</p>
+            <p>Location: Kampala</p>
+            <a href="#" class="apply-btn">Apply Now</a>
+        </div>
+        <div class="job-card">
+            <h3>Software Developer</h3>
+            <p>Company: Tech Solutions Uganda</p>
+            <p>Location: Entebbe</p>
+            <a href="#" class="apply-btn">Apply Now</a>
+        </div>
+        <div class="job-card">
+            <h3>Marketing Officer</h3>
+            <p>Company: Bright Future Co.</p>
+            <p>Location: Jinja</p>
+            <a href="#" class="apply-btn">Apply Now</a>
+        </div>
+    </div>
+
+    <section class="download-section">
+        <h2>Download Our Documents</h2>
+        <p>Access our brochures, job application forms, and other useful resources below.</p>
+
+        <div class="download-buttons">
+
+            <a href="MyMagazine.pdf" download class="download-btn">📄 Download Brochure (PDF)</a>
+            <a href="MyFlyer.png" download class="download-btn">📝 Download Job Application
+                Form (Word)</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Joblink Uganda | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // Job search filter
+        document.getElementById("jobSearch").addEventListener("keyup", function() {
+            let filter = this.value.toLowerCase();
+            let jobs = document.getElementById("jobList").getElementsByClassName("job-card");
+            Array.from(jobs).forEach(function(job) {
+                let text = job.innerText.toLowerCase();
+                job.style.display = text.includes(filter) ? "" : "none";
+            });
+        });
+    </script>
+
+</body>
+</html>

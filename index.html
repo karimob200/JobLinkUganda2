@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joblink Uganda</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+    <header>
+        <img src="MyLogo.png" alt="MyLogo">
+        <p>Connecting Job Seekers with Employers</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="employers.html">Employers</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Slideshow -->
+    <div class="slideshow-container">
+        <img class="slides" src="lady labouring.jpg" alt="Job Image 1">
+        <img class="slides" src="women.jpg" alt="Job Image 2">
+        <img class="slides" src="mobile phones.jpg" alt="Job Image 3">
+    </div>
+
+    <section class="about">
+        <h2>About Joblink Uganda</h2>
+        <p>Joblink Uganda helps connect job seekers with potential employers quickly and efficiently. Our platform
+            offers a wide range of job opportunities across various industries, empowering Ugandans to find the right
+            career path.
+        </p>
+
+        <!--My Button -->
+
+        <a href="#" class="cta-btn">Find a Job Now</a>
+
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <h2>Watch Our Introduction Video</h2>
+        <div class="video-container">
+
+            <!--<iframe width="560" height="315" src="https://www.youtube.com/watch?v=v-rRUC6FpHE"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe> 
+        -->
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/v-rRUC6FpHE?si=KVOBznodLAW6uC9y"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+
+        </div>
+    </section>
+
+    <!-- my document links -->
+
+
+    <section class="download-section">
+        <h2>Download Our Documents</h2>
+        <p>Access our brochures, job application forms, and other useful resources below.</p>
+
+        <div class="download-buttons">
+
+            <a href="MyMagazine.pdf" download class="download-btn">📄 Download Brochure (PDF)</a>
+            <a href="MyFlyer.png" download class="download-btn">📝 Download Job Application
+                Form (Word)</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Joblink Uganda | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+        function showSlides() {
+            let slides = document.getElementsByClassName("slides");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) { slideIndex = 1 }
+            slides[slideIndex - 1].style.display = "block";
+            setTimeout(showSlides, 3000); // Change every 3 seconds
+        }
+        showSlides();
+    </script>
+
+</body>
+
+</html>

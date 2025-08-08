@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+header {
+
+    background-color: #c3e6ba;
+    color: rgb(0, 0, 0);
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+}
+
+header img{
+
+    width: 200px;
+}
+
+
+nav {
+    background-color: #036610;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #68c918;
+}
+/* Slideshow */
+.slideshow-container {
+    position: relative;
+    max-width: 100%;
+    height: 700px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slides {
+    display: none;
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+}
+/* About section */
+.about {
+    padding: 20px;
+    background: white;
+    text-align: center;
+}
+.about h2 {
+    color: #135c05;
+    margin-bottom: 10px;
+}
+footer {
+    background-color: #025209;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #6fda0bc2;
+    color: #05661a;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+.cta-btn:hover {
+    background-color: #e6b800;
+}
+
+.video-section {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+.video-section h2 {
+    color: #225c07;
+    margin-bottom: 20px;
+}
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    background: #000;
+    padding-top: 20px;
+}
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.download-section {
+    background: #f9f9f9;
+    padding: 30px;
+    text-align: center;
+}
+.download-section h2 {
+    color: #087c08;
+    margin-bottom: 10px;
+}
+.download-section p {
+    margin-bottom: 20px;
+}
+.download-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+.download-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #6fc70a;
+    color: #197c05;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+.download-btn:hover {
+    background-color: #6fc70a;
+}
